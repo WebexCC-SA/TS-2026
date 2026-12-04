@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "flowmcp": {
+      "url": "https://agentic-server-platform.produs1.ciscoccservice.com/mcp/webex-contactcenter",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer M2UwMmRjZDUtNjVmZi00NDZiLWIwYWYtMjU2ZDMyZTQxOTg1NWM2OTFiYjgtMzk1_P0A1_e56f00d4-98d8-4b62-a165-d05a41243d98"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "id": "webexToken",
+      "type": "promptString",
+      "description": "Bearer M2UwMmRjZDUtNjVmZi00NDZiLWIwYWYtMjU2ZDMyZTQxOTg1NWM2OTFiYjgtMzk1_P0A1_e56f00d4-98d8-4b62-a165-d05a41243d98",
+      "password": true
+    }
+  ]
+}
